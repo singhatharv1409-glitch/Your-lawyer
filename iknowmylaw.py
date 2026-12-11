@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 st.title("⚖️ Atharv AI: Indian Legal Intelligence Platform")
-st.caption("Powered by Gemini • Statute & Case Analysis (BNS, BNSS, BSA, IPC)")
+st.caption("Powered by the Constitution of India • Statute & Case Analysis (BNS, BNSS, BSA, IPC)")
 
 # Sidebar Navigation
 domain = st.sidebar.selectbox(
